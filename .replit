@@ -1,0 +1,9 @@
+run = "npm start"
+entrypoint = "main.sh"
+
+[[ports]]
+localPort = 5000
+externalPort = 80
+
+[agent]
+expertMode = true
